@@ -1,6 +1,7 @@
-# Hola, soy Sweetpvin 👋
+# Hola
+Usuario de Debian
 
-Estudiante de programación en Colombia 🇨🇴. Me gusta crear experiencias interactivas que mezclan lo físico y lo digital: juegos controlados con hardware real, escenas 3D en el navegador y sitios web.
+Ingeniero Multimedia
 
 ## 🛠️ Tecnologías
 
